@@ -1,10 +1,10 @@
 // API Configuration Constants
 export const API_CONFIG = {
     // Base API URL
-    BASE_URL: 'https://e-bachatgat-backend-app.vercel.app/api',
+    BASE_URL: 'https://e-bachatgat-backend-app-five.vercel.app/api',
     
     // Blob Storage Base URL
-    BLOB_BASE_URL: 'https://adwy4p56ayhtbrl8.public.blob.vercel-storage.com',
+    BLOB_BASE_URL: 'https://winlx8gcf2ijfapq.public.blob.vercel-storage.com',
     
     // API Endpoints
     ENDPOINTS: {
